@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>Direto do Metrô - Status de Linhas</title>
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-5VHYB4REQK"></script>
+		<script type="application/javascript">
+		window.dataLayer = window.dataLayer || [];
+
+		function gtag() {
+			dataLayer.push(arguments);
+		}
+
+		gtag("js", new Date());
+		gtag("set", {
+			anonymize_ip: true,
+			link_attribution: true,
+			linker: {
+				accept_incoming: true
+			},
+			url_passthrough: true
+		});
+		gtag("config", "G-5VHYB4REQK");
+		</script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3260663032123586" crossorigin="anonymous"></script>
+		<script async src="https://fundingchoicesmessages.google.com/i/pub-3260663032123586?ers=1" nonce="9ZV2m6h3oUGX58Ob88tpWA"></script>
+		<script type="application/javascript" nonce="9ZV2m6h3oUGX58Ob88tpWA">
+		(function () {
+			function signalGooglefcPresent() {
+				if (!window.frames["googlefcPresent"]) {
+					if (document.body) {
+						const iframe = document.createElement("iframe");
+						iframe.style = "width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;";
+						iframe.style.display = "none";
+						iframe.name = "googlefcPresent";
+						document.body.appendChild(iframe);
+					} else { setTimeout(signalGooglefcPresent, 0); }
+				}
+			}
+			signalGooglefcPresent();
+		})();
+		</script>
+		<script type="text/javascript">
+		(function (property) {
+			property.googlefc = property.googlefc || {};
+			property.googlefc.ccpa = property.googlefc.ccpa || {};
+			property.googlefc.callbackQueue = property.googlefc.callbackQueue || [];
+
+			property.googlefc.callbackQueue.push({
+				AD_BLOCK_DATA_READY: () => {
+					const adBlockerStatus = property.googlefc.getAdBlockerStatus();
+					const adBlockerStatusEnum = Object.freeze(property.googlefc.AdBlockerStatusEnum);
+
+					gtag("event", Object.keys(adBlockerStatusEnum).find(status => adBlockerStatusEnum[status] === adBlockerStatus), {
+						event_category: "ad_blocker_status",
+						non_interaction: true
+					});
+
+					const allowAdsStatus = property.googlefc.getAllowAdsStatus();
+					const allowAdsStatusEnum = Object.freeze(property.googlefc.AllowAdsStatusEnum);
+
+					gtag("event", Object.keys(allowAdsStatusEnum).find(status => allowAdsStatusEnum[status] === allowAdsStatus), {
+						event_category: "allow_ads_status",
+						non_interaction: true
+					});
+				}
+			});
+
+			property.googlefc.callbackQueue.push({
+				INITIAL_CCPA_DATA_READY: () => {
+					const initialCcpaStatus = property.googlefc.ccpa.getInitialCcpaStatus();
+					const initialCcpaStatusEnum = Object.freeze(property.googlefc.ccpa.InitialCcpaStatusEnum);
+
+					gtag("event", Object.keys(initialCcpaStatusEnum).find(status => initialCcpaStatusEnum[status] === initialCcpaStatus), {
+						event_category: "initial_ccpa_status",
+						non_interaction: true
+					});
+				}
+			});
+		})(window);
+		</script>
+		<meta http-equiv="refresh" content="900">
+		<meta property="og:title" content="Direto do Metrô">
+		<meta property="og:type" content="website">
+		<meta property="og:description" content="Notificações automáticas de alterações/incidentes reportados no Direto do Metrô.">
+		<meta property="og:locale" content="pt_BR">
+		<meta property="og:image" content="https://direto-do-metro.appspot.com/img/ios/Icon-72@2x.png">
+		<meta name="author" content="César de Tassis Filho">
+		<meta name="twitter:site" content="@Direto_do_Metro">
+		<meta name="twitter:creator" content="@CTF">
+		<link rel="apple-touch-icon" href="../../../img/ios/Icon.png">
+		<link rel="apple-touch-icon" sizes="72x72" href="../../../img/ios/Icon-72.png">
+		<link rel="apple-touch-icon" sizes="114x114" href="../../../img/ios/Icon@2x.png">
+		<link rel="apple-touch-icon" sizes="144x144" href="../../../img/ios/Icon-72@2x.png">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap.min.css" integrity="sha384-MY3lqAyZWEjvYefTFTBYUN85pnmwAxdSjsX+8IqCP1N5VBzOIX6GNo1rUt9gz74C" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap-responsive.min.css" integrity="sha384-F6SkVapMeW8omBv9cyqV+15oQ6VSZ+g9B3dXePPOKKVGEdFOfLo50I4anpVkG3kQ" crossorigin="anonymous">
+		<!--[if lt IE 9]><script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js" integrity="sha384-qFIkRsVO/J5orlMvxK1sgAt2FXT67og+NyFTITYzvbIP1IJavVEKZM7YWczXkwpB" crossorigin="anonymous"></script><![endif]-->
+	</head>
+	<body>
+		<div class="navbar navbar-inverse navbar-static-top">
+			<div class="navbar-inner">
+				<a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</a>
+				<a class="brand" href="../../../index.html">Direto do Metrô</a>
+				<div class="nav-collapse collapse">
+					<ul class="nav pull-left">
+						<li ><a href="../../../index.html">Agora</a></li>
+						<li ><a href="../../../dftm/history.html">Histórico de Ocorrências</a></li>
+						<li  class="active"><a href="../../../line.html">Status de Linhas</a></li>
+						<li><a class="addthis_button_twitter_follow" addthis:userid="Direto_do_Metro"></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="container-fluid">
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<div class="alert alert-block alert-error">
+						<h4>Atenção!</h4>
+						Este projeto foi descontinuado. Os dados aqui armazenados permanecerão disponíveis por tempo indeterminado, porém nenhum dado novo será coletado.
+						<br>
+						Para receber notificações automáticas e em tempo real de alterações/incidentes reportados no Direto do Metrô e no Direto da CPTM acesse o <a href="https://diretodostrens.com.br/">Direto dos Trens</a>.
+					</div>
+				</div>
+			</div><div class="row-fluid">
+	<div class="span12">
+		<h4>Status de Linha:</h4>
+		<table class="table table-striped table-bordered table-hover table-condensed">
+			<thead>
+				<tr>
+					<th>Primeira Ocorrência</th>
+					<th>Última Ocorrência</th>
+					<th>Nome</th>
+					<th>Situação</th>
+					<th>Descrição</th>
+					<th>Código</th>
+					<th>Tipo</th>
+					<th>Ações</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr class="info">
+					<td>09/10/2013 00:00:47</td>
+					<td>02/04/2018 00:31:00</td>
+					<td>Linha 4-Amarela</td>
+					<td>Operação Encerrada</td>
+					<td></td>
+					<td>4</td>
+					<td>VIAQUATRO</td>
+					<td><a class="btn btn-info btn-mini" href="../3f1e48b967fbe8ad95f41f1e55ac0972.html">Detalhes</a></td>
+				</tr>
+			</tbody>
+		</table>
+		<h4>Ocorrência(s) Direto do Metrô:</h4>
+		<table class="table table-striped table-bordered table-hover table-condensed">
+			<thead>
+				<tr>
+					<th>Atualização Metrô</th>
+					<th>Atualização ViaQuatro</th>
+					<th>Ações</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>02/08/2015 03:17:01</td>
+					<td>02/08/2015 03:17:01</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5749860858855424.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 03:15:48</td>
+					<td>02/08/2015 03:15:48</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5683193839616000.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:37:14</td>
+					<td>02/08/2015 02:37:14</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5687672953634816.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:35:53</td>
+					<td>02/08/2015 02:35:53</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5134853351669760.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:12:04</td>
+					<td>02/08/2015 02:12:04</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5712542290673664.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:10:49</td>
+					<td>02/08/2015 02:10:49</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5677430530375680.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:07:10</td>
+					<td>02/08/2015 02:07:10</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5716531912638464.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 02:05:47</td>
+					<td>02/08/2015 02:05:47</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5722295221878784.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:44:01</td>
+					<td>02/08/2015 01:44:01</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5719971107700736.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:42:23</td>
+					<td>02/08/2015 01:42:23</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5697129800531968.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:40:07</td>
+					<td>02/08/2015 01:40:07</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5697803305091072.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:03:07</td>
+					<td>02/08/2015 01:03:07</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5729814501654528.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:01:26</td>
+					<td>02/08/2015 01:01:04</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/4891798333816832.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>02/08/2015 01:00:43</td>
+					<td>02/08/2015 01:01:04</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5439637518548992.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 04:27:11</td>
+					<td>01/08/2015 04:27:12</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5134465194000384.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 04:25:45</td>
+					<td>01/08/2015 04:25:45</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5646245175492608.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 03:56:50</td>
+					<td>01/08/2015 03:57:00</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5157203019300864.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 03:55:31</td>
+					<td>01/08/2015 03:55:31</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5206389655863296.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 03:52:01</td>
+					<td>01/08/2015 03:52:01</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5075379194691584.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 03:50:43</td>
+					<td>01/08/2015 03:50:43</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/4814527711412224.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 01:51:03</td>
+					<td>01/08/2015 01:51:03</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5638329148112896.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 01:49:24</td>
+					<td>01/08/2015 01:49:24</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/6221902594965504.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 00:44:03</td>
+					<td>01/08/2015 00:44:03</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/5637879250288640.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 00:42:43</td>
+					<td>01/08/2015 00:42:43</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/6310746677837824.html">Detalhes</a></td>
+				</tr>
+				<tr>
+					<td>01/08/2015 00:01:08</td>
+					<td>01/08/2015 00:01:08</td>
+					<td><a class="btn btn-info btn-mini" href="../../../dftm/history/show/6227190773448704.html">Detalhes</a></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</div>
+<div class="row-fluid">
+	<div class="span12">
+		<ul class="pager">
+			<li class="previous ">
+				<a href="51.html">← Página Anterior</a>
+			</li>
+			<li class="next ">
+				<a href="53.html">Próxima Página →</a>
+			</li>
+		</ul>
+	</div>
+</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<p class="text-center"><small>Dados importados do <a target="_blank" href="http://www.metro.sp.gov.br/">Metrô | Companhia do Metropolitano de São Paulo</a>.</small></p>
+				</div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+		</div>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha384-+PEWXCk8F17zxsQsEjkuHjUN4yFMHv03eKxKLrqwDql8FJQM0NeSvHRZFVLfXyn7" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/js/bootstrap.min.js" integrity="sha384-7sVK908dLMjOwvGD47EHg9cxk32sTpllx4Qqg0vzxEIlyBSsK9UauzrqZl8SPP0+" crossorigin="anonymous"></script>
+		<script>
+			$(document).ready(
+				function(){
+					$("table:not(.linhas)").tablesorter();
+					$("table.linhas").tablesorter({sortList:[[3,0]]});
+				}
+			);
+		</script>
+		<a href="https://prhopo.z0p.org/" style="display: none;">Contato</a>
+	</body>
+</html>

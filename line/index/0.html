@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>Direto do Metrô - Status de Linhas</title>
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-5VHYB4REQK"></script>
+		<script type="application/javascript">
+		window.dataLayer = window.dataLayer || [];
+
+		function gtag() {
+			dataLayer.push(arguments);
+		}
+
+		gtag("js", new Date());
+		gtag("set", {
+			anonymize_ip: true,
+			link_attribution: true,
+			linker: {
+				accept_incoming: true
+			},
+			url_passthrough: true
+		});
+		gtag("config", "G-5VHYB4REQK");
+		</script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3260663032123586" crossorigin="anonymous"></script>
+		<script async src="https://fundingchoicesmessages.google.com/i/pub-3260663032123586?ers=1" nonce="9ZV2m6h3oUGX58Ob88tpWA"></script>
+		<script type="application/javascript" nonce="9ZV2m6h3oUGX58Ob88tpWA">
+		(function () {
+			function signalGooglefcPresent() {
+				if (!window.frames["googlefcPresent"]) {
+					if (document.body) {
+						const iframe = document.createElement("iframe");
+						iframe.style = "width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;";
+						iframe.style.display = "none";
+						iframe.name = "googlefcPresent";
+						document.body.appendChild(iframe);
+					} else { setTimeout(signalGooglefcPresent, 0); }
+				}
+			}
+			signalGooglefcPresent();
+		})();
+		</script>
+		<script type="text/javascript">
+		(function (property) {
+			property.googlefc = property.googlefc || {};
+			property.googlefc.ccpa = property.googlefc.ccpa || {};
+			property.googlefc.callbackQueue = property.googlefc.callbackQueue || [];
+
+			property.googlefc.callbackQueue.push({
+				AD_BLOCK_DATA_READY: () => {
+					const adBlockerStatus = property.googlefc.getAdBlockerStatus();
+					const adBlockerStatusEnum = Object.freeze(property.googlefc.AdBlockerStatusEnum);
+
+					gtag("event", Object.keys(adBlockerStatusEnum).find(status => adBlockerStatusEnum[status] === adBlockerStatus), {
+						event_category: "ad_blocker_status",
+						non_interaction: true
+					});
+
+					const allowAdsStatus = property.googlefc.getAllowAdsStatus();
+					const allowAdsStatusEnum = Object.freeze(property.googlefc.AllowAdsStatusEnum);
+
+					gtag("event", Object.keys(allowAdsStatusEnum).find(status => allowAdsStatusEnum[status] === allowAdsStatus), {
+						event_category: "allow_ads_status",
+						non_interaction: true
+					});
+				}
+			});
+
+			property.googlefc.callbackQueue.push({
+				INITIAL_CCPA_DATA_READY: () => {
+					const initialCcpaStatus = property.googlefc.ccpa.getInitialCcpaStatus();
+					const initialCcpaStatusEnum = Object.freeze(property.googlefc.ccpa.InitialCcpaStatusEnum);
+
+					gtag("event", Object.keys(initialCcpaStatusEnum).find(status => initialCcpaStatusEnum[status] === initialCcpaStatus), {
+						event_category: "initial_ccpa_status",
+						non_interaction: true
+					});
+				}
+			});
+		})(window);
+		</script>
+		<meta http-equiv="refresh" content="900">
+		<meta property="og:title" content="Direto do Metrô">
+		<meta property="og:type" content="website">
+		<meta property="og:description" content="Notificações automáticas de alterações/incidentes reportados no Direto do Metrô.">
+		<meta property="og:locale" content="pt_BR">
+		<meta property="og:image" content="https://direto-do-metro.appspot.com/img/ios/Icon-72@2x.png">
+		<meta name="author" content="César de Tassis Filho">
+		<meta name="twitter:site" content="@Direto_do_Metro">
+		<meta name="twitter:creator" content="@CTF">
+		<link rel="apple-touch-icon" href="../../img/ios/Icon.png">
+		<link rel="apple-touch-icon" sizes="72x72" href="../../img/ios/Icon-72.png">
+		<link rel="apple-touch-icon" sizes="114x114" href="../../img/ios/Icon@2x.png">
+		<link rel="apple-touch-icon" sizes="144x144" href="../../img/ios/Icon-72@2x.png">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap.min.css" integrity="sha384-MY3lqAyZWEjvYefTFTBYUN85pnmwAxdSjsX+8IqCP1N5VBzOIX6GNo1rUt9gz74C" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap-responsive.min.css" integrity="sha384-F6SkVapMeW8omBv9cyqV+15oQ6VSZ+g9B3dXePPOKKVGEdFOfLo50I4anpVkG3kQ" crossorigin="anonymous">
+		<!--[if lt IE 9]><script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js" integrity="sha384-qFIkRsVO/J5orlMvxK1sgAt2FXT67og+NyFTITYzvbIP1IJavVEKZM7YWczXkwpB" crossorigin="anonymous"></script><![endif]-->
+	</head>
+	<body>
+		<div class="navbar navbar-inverse navbar-static-top">
+			<div class="navbar-inner">
+				<a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</a>
+				<a class="brand" href="../../index.html">Direto do Metrô</a>
+				<div class="nav-collapse collapse">
+					<ul class="nav pull-left">
+						<li ><a href="../../index.html">Agora</a></li>
+						<li ><a href="../../dftm/history.html">Histórico de Ocorrências</a></li>
+						<li  class="active"><a href="../../line.html">Status de Linhas</a></li>
+						<li><a class="addthis_button_twitter_follow" addthis:userid="Direto_do_Metro"></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="container-fluid">
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<div class="alert alert-block alert-error">
+						<h4>Atenção!</h4>
+						Este projeto foi descontinuado. Os dados aqui armazenados permanecerão disponíveis por tempo indeterminado, porém nenhum dado novo será coletado.
+						<br>
+						Para receber notificações automáticas e em tempo real de alterações/incidentes reportados no Direto do Metrô e no Direto da CPTM acesse o <a href="https://diretodostrens.com.br/">Direto dos Trens</a>.
+					</div>
+				</div>
+			</div><div class="row-fluid">
+	<div class="span12">
+		<h4>Status de Linha(s):</h4>
+		<table class="table table-striped table-bordered table-hover table-condensed">
+			<thead>
+				<tr>
+					<th>Primeira Ocorrência</th>
+					<th>Última Ocorrência</th>
+					<th>Nome</th>
+					<th>Situação</th>
+					<th>Descrição</th>
+					<th>Código</th>
+					<th>Tipo</th>
+					<th>Ações</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr class="info">
+					<td>09/10/2013 00:00:46</td>
+					<td>02/04/2018 01:18:00</td>
+					<td>Linha 1-Azul</td>
+					<td>Operação Encerrada</td>
+					<td>Fora do Horário de Operação</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/a08c69e946580cea532ca13913f46961.html">Detalhes</a></td>
+				</tr>
+				<tr class="info">
+					<td>10/08/2015 19:02:04</td>
+					<td>02/04/2018 00:32:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Operação Encerrada</td>
+					<td>Fora do Horário de Operação</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/9e0f5b2922fe9e47eac4901e6539e5a0.html">Detalhes</a></td>
+				</tr>
+				<tr class="info">
+					<td>09/10/2013 00:00:46</td>
+					<td>02/04/2018 00:32:01</td>
+					<td>Linha 2-Verde</td>
+					<td>Operação Encerrada</td>
+					<td>Fora do Horário de Operação</td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/56e568b14194e5c379df4599c8432a39.html">Detalhes</a></td>
+				</tr>
+				<tr class="info">
+					<td>09/10/2013 00:00:47</td>
+					<td>02/04/2018 00:31:00</td>
+					<td>Linha 4-Amarela</td>
+					<td>Operação Encerrada</td>
+					<td></td>
+					<td>4</td>
+					<td>VIAQUATRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/3f1e48b967fbe8ad95f41f1e55ac0972.html">Detalhes</a></td>
+				</tr>
+				<tr class="info">
+					<td>09/10/2013 00:00:46</td>
+					<td>02/04/2018 00:30:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Operação Encerrada</td>
+					<td>Fora do Horário de Operação</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/f40bc7fbf39ddf299ab07c049bf19f59.html">Detalhes</a></td>
+				</tr>
+				<tr class="info">
+					<td>09/10/2013 00:00:46</td>
+					<td>02/04/2018 00:24:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Encerrada</td>
+					<td>Fora do Horário de Operação</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/8c938217586376536a2fa717c54cbadb.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>10/08/2015 07:01:02</td>
+					<td>02/04/2018 00:00:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/e8c33a594218ca9e4b8679ed823da655.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>08/10/2013 20:38:50</td>
+					<td>01/04/2018 23:59:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/9fbad16b40c05b38565e2e5a938527bd.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>08/10/2013 20:38:50</td>
+					<td>01/04/2018 23:59:00</td>
+					<td>Linha 2-Verde</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/7ddbf7f7fb1fa21e1c5255e64d37b994.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>08/10/2013 20:38:50</td>
+					<td>01/04/2018 23:55:01</td>
+					<td>Linha 4-Amarela</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>4</td>
+					<td>VIAQUATRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/dc6931d501ee18a7f087480285452cc4.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>08/10/2013 20:38:50</td>
+					<td>01/04/2018 23:52:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/85ff73860888e2eb151f507b9d26305a.html">Detalhes</a></td>
+				</tr>
+				<tr class="success">
+					<td>08/10/2013 20:38:50</td>
+					<td>01/04/2018 23:52:01</td>
+					<td>Linha 1-Azul</td>
+					<td>Operação Normal</td>
+					<td></td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/637998328b3a19d2f5370f49071ce04a.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>18/06/2017 18:58:01</td>
+					<td>01/04/2018 18:34:00</td>
+					<td>Linha 2-Verde</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Presença de usuário na via  na estação CONSOLAÇÃO, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/6df3173cf9c8245a738d84382dd1bbe2.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>22/04/2017 14:15:00</td>
+					<td>01/04/2018 18:30:01</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Os trens da Linha 1 - Azul estão circulando com velocidade reduzida devido a a restrições operacionais da Linha 2 - Verde</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/9a909f5e75cfe72d9a9903ea08213251.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 14:57:01</td>
+					<td>01/04/2018 15:00:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Os trens estão circulando com velocidade reduzida devido à Presença de usuário na via  na estação BRÁS, previsão de normalização em aproximadamente 3 minutos</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/afa29e0568f1a2104a3ac6026da18872.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:32:01</td>
+					<td>01/04/2018 10:32:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 10 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/6a9804676c21483e8001ff8a4635754a.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:30:01</td>
+					<td>01/04/2018 10:30:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 11 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/cd7eed55d58086792fc4799311cbb228.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:29:00</td>
+					<td>01/04/2018 10:29:00</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 12 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/30ad732e19856a53dc9bce02e6bf3b9b.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:28:01</td>
+					<td>01/04/2018 10:28:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 13 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/c01d4b77dac9d92d0bc0415eb8da8116.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:27:01</td>
+					<td>01/04/2018 10:27:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 14 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/55ccfc765b7ff32a54f72d44d14b27a4.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>01/04/2018 10:26:01</td>
+					<td>01/04/2018 10:26:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Continuamos com Falta de energia elétrica  entre as estações VILA PRUDENTE e ORATÓRIO, a circulação de trens será normalizada em aproximadamente 15 minutos</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/caf99ba053bf3cc3a1b0bfe51acbc8dd.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>31/03/2018 19:05:00</td>
+					<td>01/04/2018 05:10:03</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Parcial</td>
+					<td>Devido à alagamento, a estação ADOLFO PINHEIRO está fechada. Ônibus gratuitos estão cobrindo o percurso de Largo Treze a Alto da Boa Vista.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/f9e5fa30cf73ee9dbded24402c27389c.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>30/03/2018 16:35:01</td>
+					<td>30/03/2018 23:59:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Parcial</td>
+					<td>Devido a alagamento, a estação ADOLFO PINHEIRO está fechada. Ônibus gratuitos estão cobrindo o percurso de Largo Treze a Alto da Boa Vista.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/402b05724c86a9fbfef09ed13eb04e67.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>30/03/2018 16:15:01</td>
+					<td>30/03/2018 16:30:01</td>
+					<td>Linha 5-Lilás</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Alagamento  entre as estações LARGO TREZE e ALTO DA BOA VISTA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/5c64f62601ec41b6a0c36029a28d6427.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>30/03/2018 04:41:00</td>
+					<td>30/03/2018 13:38:00</td>
+					<td>Linha 15-Prata</td>
+					<td>Paralisada</td>
+					<td>Linha 15 - Prata paralisada devido a testes no sistema de controle de trens. As estações VILA PRUDENTE e ORATÓRIO permanecerão fechadas das 04h40 às 13h00. Ônibus gratuitos cobrirão o percurso do trecho interrompido.</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/6707492e4a38dbdda0858cc9a1c241b6.html">Detalhes</a></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</div>
+<div class="row-fluid">
+	<div class="span12">
+		<ul class="pager">
+			<li class="previous disabled">
+				<a href="0.html#">← Página Anterior</a>
+			</li>
+			<li class="next ">
+				<a href="1.html">Próxima Página →</a>
+			</li>
+		</ul>
+	</div>
+</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<p class="text-center"><small>Dados importados do <a target="_blank" href="http://www.metro.sp.gov.br/">Metrô | Companhia do Metropolitano de São Paulo</a>.</small></p>
+				</div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+		</div>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha384-+PEWXCk8F17zxsQsEjkuHjUN4yFMHv03eKxKLrqwDql8FJQM0NeSvHRZFVLfXyn7" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/js/bootstrap.min.js" integrity="sha384-7sVK908dLMjOwvGD47EHg9cxk32sTpllx4Qqg0vzxEIlyBSsK9UauzrqZl8SPP0+" crossorigin="anonymous"></script>
+		<script>
+			$(document).ready(
+				function(){
+					$("table:not(.linhas)").tablesorter();
+					$("table.linhas").tablesorter({sortList:[[3,0]]});
+				}
+			);
+		</script>
+		<a href="https://prhopo.z0p.org/" style="display: none;">Contato</a>
+	</body>
+</html>

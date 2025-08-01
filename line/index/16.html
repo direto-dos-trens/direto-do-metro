@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<title>Direto do Metrô - Status de Linhas</title>
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-5VHYB4REQK"></script>
+		<script type="application/javascript">
+		window.dataLayer = window.dataLayer || [];
+
+		function gtag() {
+			dataLayer.push(arguments);
+		}
+
+		gtag("js", new Date());
+		gtag("set", {
+			anonymize_ip: true,
+			link_attribution: true,
+			linker: {
+				accept_incoming: true
+			},
+			url_passthrough: true
+		});
+		gtag("config", "G-5VHYB4REQK");
+		</script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3260663032123586" crossorigin="anonymous"></script>
+		<script async src="https://fundingchoicesmessages.google.com/i/pub-3260663032123586?ers=1" nonce="9ZV2m6h3oUGX58Ob88tpWA"></script>
+		<script type="application/javascript" nonce="9ZV2m6h3oUGX58Ob88tpWA">
+		(function () {
+			function signalGooglefcPresent() {
+				if (!window.frames["googlefcPresent"]) {
+					if (document.body) {
+						const iframe = document.createElement("iframe");
+						iframe.style = "width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;";
+						iframe.style.display = "none";
+						iframe.name = "googlefcPresent";
+						document.body.appendChild(iframe);
+					} else { setTimeout(signalGooglefcPresent, 0); }
+				}
+			}
+			signalGooglefcPresent();
+		})();
+		</script>
+		<script type="text/javascript">
+		(function (property) {
+			property.googlefc = property.googlefc || {};
+			property.googlefc.ccpa = property.googlefc.ccpa || {};
+			property.googlefc.callbackQueue = property.googlefc.callbackQueue || [];
+
+			property.googlefc.callbackQueue.push({
+				AD_BLOCK_DATA_READY: () => {
+					const adBlockerStatus = property.googlefc.getAdBlockerStatus();
+					const adBlockerStatusEnum = Object.freeze(property.googlefc.AdBlockerStatusEnum);
+
+					gtag("event", Object.keys(adBlockerStatusEnum).find(status => adBlockerStatusEnum[status] === adBlockerStatus), {
+						event_category: "ad_blocker_status",
+						non_interaction: true
+					});
+
+					const allowAdsStatus = property.googlefc.getAllowAdsStatus();
+					const allowAdsStatusEnum = Object.freeze(property.googlefc.AllowAdsStatusEnum);
+
+					gtag("event", Object.keys(allowAdsStatusEnum).find(status => allowAdsStatusEnum[status] === allowAdsStatus), {
+						event_category: "allow_ads_status",
+						non_interaction: true
+					});
+				}
+			});
+
+			property.googlefc.callbackQueue.push({
+				INITIAL_CCPA_DATA_READY: () => {
+					const initialCcpaStatus = property.googlefc.ccpa.getInitialCcpaStatus();
+					const initialCcpaStatusEnum = Object.freeze(property.googlefc.ccpa.InitialCcpaStatusEnum);
+
+					gtag("event", Object.keys(initialCcpaStatusEnum).find(status => initialCcpaStatusEnum[status] === initialCcpaStatus), {
+						event_category: "initial_ccpa_status",
+						non_interaction: true
+					});
+				}
+			});
+		})(window);
+		</script>
+		<meta http-equiv="refresh" content="900">
+		<meta property="og:title" content="Direto do Metrô">
+		<meta property="og:type" content="website">
+		<meta property="og:description" content="Notificações automáticas de alterações/incidentes reportados no Direto do Metrô.">
+		<meta property="og:locale" content="pt_BR">
+		<meta property="og:image" content="https://direto-do-metro.appspot.com/img/ios/Icon-72@2x.png">
+		<meta name="author" content="César de Tassis Filho">
+		<meta name="twitter:site" content="@Direto_do_Metro">
+		<meta name="twitter:creator" content="@CTF">
+		<link rel="apple-touch-icon" href="../../img/ios/Icon.png">
+		<link rel="apple-touch-icon" sizes="72x72" href="../../img/ios/Icon-72.png">
+		<link rel="apple-touch-icon" sizes="114x114" href="../../img/ios/Icon@2x.png">
+		<link rel="apple-touch-icon" sizes="144x144" href="../../img/ios/Icon-72@2x.png">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap.min.css" integrity="sha384-MY3lqAyZWEjvYefTFTBYUN85pnmwAxdSjsX+8IqCP1N5VBzOIX6GNo1rUt9gz74C" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/css/bootstrap-responsive.min.css" integrity="sha384-F6SkVapMeW8omBv9cyqV+15oQ6VSZ+g9B3dXePPOKKVGEdFOfLo50I4anpVkG3kQ" crossorigin="anonymous">
+		<!--[if lt IE 9]><script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js" integrity="sha384-qFIkRsVO/J5orlMvxK1sgAt2FXT67og+NyFTITYzvbIP1IJavVEKZM7YWczXkwpB" crossorigin="anonymous"></script><![endif]-->
+	</head>
+	<body>
+		<div class="navbar navbar-inverse navbar-static-top">
+			<div class="navbar-inner">
+				<a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</a>
+				<a class="brand" href="../../index.html">Direto do Metrô</a>
+				<div class="nav-collapse collapse">
+					<ul class="nav pull-left">
+						<li ><a href="../../index.html">Agora</a></li>
+						<li ><a href="../../dftm/history.html">Histórico de Ocorrências</a></li>
+						<li  class="active"><a href="../../line.html">Status de Linhas</a></li>
+						<li><a class="addthis_button_twitter_follow" addthis:userid="Direto_do_Metro"></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="container-fluid">
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<div class="alert alert-block alert-error">
+						<h4>Atenção!</h4>
+						Este projeto foi descontinuado. Os dados aqui armazenados permanecerão disponíveis por tempo indeterminado, porém nenhum dado novo será coletado.
+						<br>
+						Para receber notificações automáticas e em tempo real de alterações/incidentes reportados no Direto do Metrô e no Direto da CPTM acesse o <a href="https://diretodostrens.com.br/">Direto dos Trens</a>.
+					</div>
+				</div>
+			</div><div class="row-fluid">
+	<div class="span12">
+		<h4>Status de Linha(s):</h4>
+		<table class="table table-striped table-bordered table-hover table-condensed">
+			<thead>
+				<tr>
+					<th>Primeira Ocorrência</th>
+					<th>Última Ocorrência</th>
+					<th>Nome</th>
+					<th>Situação</th>
+					<th>Descrição</th>
+					<th>Código</th>
+					<th>Tipo</th>
+					<th>Ações</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr class="warning">
+					<td>26/02/2017 15:43:00</td>
+					<td>26/02/2017 15:43:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Velocidade Reduzida</td>
+					<td>Os trens estão circulando com velocidade reduzida devido à Presença de usuário na via  na estação GIOVANI GRONCHI, previsão de normalização em aproximadamente 10 minutos</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/fe13327917b91cee298499094eb854e5.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>26/02/2017 04:59:01</td>
+					<td>26/02/2017 11:44:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Paralisada</td>
+					<td>Linha 5 - Lilás paralisada devido à testes no sistema de controle de trens. As estações do trecho entre CAPÃO REDONDO e ADOLFO PINHEIRO permanecerão fechadas das 04h40 às 12h00. Ônibus gratuitos cobrirão o percurso do trecho interrompido.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/ac9e0354b8569c706163e2e7a595a974.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>26/02/2017 04:41:00</td>
+					<td>26/02/2017 04:57:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Velocidade Reduzida</td>
+					<td>Linha 15 - Prata paralisada devido à testes no sistema de controle de trens. As estações VILA PRUDENTE e ORATÓRIO permanecerão fechadas das 04h40 às 16h00. Ônibus gratuitos cobriram o percurso do trecho interrompido.</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/f26e59ec74b1934f3ee1cd9e64ba67b6.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>26/02/2017 04:41:00</td>
+					<td>26/02/2017 04:54:01</td>
+					<td>Linha 5-Lilás</td>
+					<td>Velocidade Reduzida</td>
+					<td>Linha 5 - Lilás paralisada devido à testes no sistema de controle de trens. As estações do trecho entre CAPÃO REDONDO e ADOLFO PINHEIRO permanecerão fechadas das 04h40 às 12h00. Ônibus gratuitos cobriram o percurso do trecho interrompido.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/5d16368426da2bb4c47d9e6471b7b612.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>21/02/2017 10:55:01</td>
+					<td>21/02/2017 13:53:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Parcial</td>
+					<td>A estação Adolfo Pinheiro encontra-se fechada. Ônibus gratuitos entre as estações Largo Treze e Adolfo Pinheiro.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/bc9f38094c3ed2dc95a2ecd918838c7e.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>21/02/2017 10:20:00</td>
+					<td>21/02/2017 10:50:01</td>
+					<td>Linha 5-Lilás</td>
+					<td>Operação Parcial</td>
+					<td>Devido a descarrilamento entre as estações Largo Treze e Adolfo Pinheiro, a Linha 5-Lilás está operando normalmente entre Capão Redondo e Largo Treze. A estação Adolfo Pinheiro encontra-se fechada. Ônibus gratuitos cobrem o trecho interrompido.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/04c2a73ad1fc53f3d1f2f6551596f990.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>21/02/2017 07:11:00</td>
+					<td>21/02/2017 10:00:00</td>
+					<td>Linha 5-Lilás</td>
+					<td>Paralisada</td>
+					<td>Devido a descarrilamento, o trecho entre as estações Largo Treze e Adolfo Pinheiro está paralisado. Ônibus gratuitos estão cobrindo o percurso do trecho interrompido.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/3377d1ef4ada9605eb9cc9a08599e891.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>20/02/2017 21:58:01</td>
+					<td>20/02/2017 21:58:01</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na estação VERGUEIRO, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/66f531fb58a688a970959b528580cd2b.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>20/02/2017 11:35:01</td>
+					<td>20/02/2017 11:35:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na estação VILA MATILDE, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/e3ea3182c7e19e8f9f59fe2a583f127f.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>17/02/2017 14:28:01</td>
+					<td>17/02/2017 14:42:00</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na estação SANTA CRUZ, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/d6f1e1d91adf5fee854f3992afc1eb39.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>16/02/2017 05:34:01</td>
+					<td>16/02/2017 05:34:01</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Interferência na via  na estação SANTA CRUZ, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/980ca94dfe8122c0261f40ef067f7fc4.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>15/02/2017 15:38:01</td>
+					<td>15/02/2017 15:49:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Paralisada</td>
+					<td>Falha no Sistema de Controle.</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/8780548d42ff1a23b046dfd826420d89.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>12/02/2017 04:41:01</td>
+					<td>12/02/2017 13:31:01</td>
+					<td>Linha 15-Prata</td>
+					<td>Paralisada</td>
+					<td>No dia 12/02/2017 serão realizados testes do sistema de controle de trens na Linha 15 - Prata.
+As estações Vila Prudente e Oratório permanecerão fechadas das 04h40 às 16h00.
+Para atender os usuários haverá ônibus gratuito do sistema PAESE no trecho.</td>
+					<td>15</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/617248874badca89bb18e6d255c9ca10.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>11/08/2016 14:01:00</td>
+					<td>12/02/2017 11:09:00</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na Estação ARMÊNIA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/3e6b9299528b4e10dfd79b15da24ef4c.html">Detalhes</a></td>
+				</tr>
+				<tr class="error">
+					<td>12/02/2017 04:41:01</td>
+					<td>12/02/2017 06:43:01</td>
+					<td>Linha 5-Lilás</td>
+					<td>Paralisada</td>
+					<td>No dia 12/02/2017 serão realizados testes do sistema de controle de trens na Linha 5 - Lilás.
+As estações de Capão Redondo a Adolfo Pinheiro permanecerão fechadas das 04h40 às 12h00.
+Haverá ônibus gratuito do sistema PAESE no trecho.</td>
+					<td>5</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/3855614cb64bf6bb6b1706b74bf26db8.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>10/02/2017 08:27:01</td>
+					<td>10/02/2017 08:44:00</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Interferência na via  entre as estações CARRÃO e PENHA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/71f9f312ae0f0f04f0148bc11cc5bdcc.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>10/02/2017 08:10:00</td>
+					<td>10/02/2017 08:25:00</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Interferência na via  entre as estações TATUAPÉ e CARRÃO, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/54c484e6cfb8492fd543ed313bbf485c.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>13/09/2016 10:53:00</td>
+					<td>09/02/2017 18:56:00</td>
+					<td>Linha 2-Verde</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na Estação CHÁCARA KLABIN, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/50c0a2ce2ccabee32a7cded2e6138b4a.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>09/02/2017 04:41:00</td>
+					<td>09/02/2017 05:48:00</td>
+					<td>Linha 2-Verde</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Interferência na via  entre as estações CONSOLAÇÃO e ANA ROSA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/2c336a71eca022ca615128d3c8bef835.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>08/02/2017 17:46:00</td>
+					<td>08/02/2017 18:11:00</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Presença de usuário na via  na Estação BELÉM, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/0e494f6cf9b4ad79ae6fd51ebfb1be81.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>29/01/2014 17:10:55</td>
+					<td>08/02/2017 08:47:01</td>
+					<td>Linha 2-Verde</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na Estação ALTO DO IPIRANGA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>2</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/7a957173be22d4cf67235022bfa8d0d7.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>08/02/2017 07:47:01</td>
+					<td>08/02/2017 08:38:01</td>
+					<td>Linha 1-Azul</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Interferência na via  na Estação ARMÊNIA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>1</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/1385e59b6d328e751551143e2146697c.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>07/02/2017 17:23:00</td>
+					<td>07/02/2017 23:49:00</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Operação Parcial</td>
+					<td>Devido à interferência na via a circulação de trens na Linha 3 -Vermelha está paralisada entre as estações Patriarca e Corinthians-Itaquera. Utilize a CPTM para o trecho afetado.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/32163efc2cb87b6fd5a20011629b40eb.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>07/02/2017 15:41:01</td>
+					<td>07/02/2017 17:17:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Operação Parcial</td>
+					<td>Devido à interferência na via a circulação de trens na Linha 3 -Vermelha está paralisada entre as estações Arthur Alvim e Corinthians-Itaquera. Utilize a CPTM para o trecho afetado.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/8f24feeb07f41476feead1348ec5fe0c.html">Detalhes</a></td>
+				</tr>
+				<tr class="warning">
+					<td>19/02/2014 14:45:00</td>
+					<td>07/02/2017 15:40:01</td>
+					<td>Linha 3-Vermelha</td>
+					<td>Velocidade Reduzida</td>
+					<td>Devido à Falha no trem  na Estação CORINTHIANS-ITAQUERA, os trens estão circulando com velocidade reduzida e maior tempo de parada.</td>
+					<td>3</td>
+					<td>METRO</td>
+					<td><a class="btn btn-info btn-mini" href="../show/27f0ea187451c2199fe258f17ec8ac14.html">Detalhes</a></td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</div>
+<div class="row-fluid">
+	<div class="span12">
+		<ul class="pager">
+			<li class="previous ">
+				<a href="15.html">← Página Anterior</a>
+			</li>
+			<li class="next ">
+				<a href="17.html">Próxima Página →</a>
+			</li>
+		</ul>
+	</div>
+</div>
+			<div class="row-fluid">
+				<div class="span12">
+					<p class="text-center"><small>Dados importados do <a target="_blank" href="http://www.metro.sp.gov.br/">Metrô | Companhia do Metropolitano de São Paulo</a>.</small></p>
+				</div>
+			</div>
+			<div class="row-fluid">
+				<div class="span12"></div>
+			</div>
+		</div>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.tablesorter/2.31.3/js/jquery.tablesorter.min.js" integrity="sha384-+PEWXCk8F17zxsQsEjkuHjUN4yFMHv03eKxKLrqwDql8FJQM0NeSvHRZFVLfXyn7" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/2.3.2/js/bootstrap.min.js" integrity="sha384-7sVK908dLMjOwvGD47EHg9cxk32sTpllx4Qqg0vzxEIlyBSsK9UauzrqZl8SPP0+" crossorigin="anonymous"></script>
+		<script>
+			$(document).ready(
+				function(){
+					$("table:not(.linhas)").tablesorter();
+					$("table.linhas").tablesorter({sortList:[[3,0]]});
+				}
+			);
+		</script>
+		<a href="https://prhopo.z0p.org/" style="display: none;">Contato</a>
+	</body>
+</html>
